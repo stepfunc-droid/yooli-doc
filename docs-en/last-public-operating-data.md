@@ -1,6 +1,6 @@
 # Yooli's Last Public Operating Data
 
-> Compiled: 2026-10-13  
+> Compiled: 2026-12-14  
 > Chinese original: [`有利网最后公开运营数据整理.md`](../docs/有利网最后公开运营数据整理.md)  
 > Purpose: reconstruct as far as possible Yooli's publicly disclosed lender counts, outstanding loan balance, overdue amount, compensation, and related metrics before and after it stopped new business and entered wind-down, while keeping different definitions used by the platform and media separate.
 >
@@ -323,6 +323,10 @@ By October 2019 Yooli had about RMB 603 million of cumulative compensation while
 The former is Yooli's bad-debt description as of March 2021; the latter is cumulative notice-appearance overdue from 2020–2024. Exact duplicate sensitivity accounts for about 1.99%, but the metrics still differ in date, definition, and unique-claim identification. The apparent difference should not be characterized as “underreported bad debt.”
 
 ---
+
+### Overseas corporate capital is outside the operating-data metrics
+
+Newly documented VIE financing disclosures, the 2020-09-07 and 2021-01-20 third-party court-document indexes concerning Yooli Holding Limited, and its Cayman strike-off effective 2023-08-31 provide no new platform-wide operating figures. See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md). The existing figures and reporting cutoff therefore remain unchanged. Equity investment, offshore corporate assets or liabilities, possible share redemptions or liquidation distributions, and PRC P2P loan balances are distinct legal and accounting categories. No actual investor repayment has been established; these records cannot be included in lender recovery or used to explain the decline from RMB 21 billion to RMB 8 billion without transactional evidence.
 
 ## 10. Principal sources
 

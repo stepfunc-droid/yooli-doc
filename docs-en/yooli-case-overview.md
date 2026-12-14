@@ -1,8 +1,8 @@
 # Yooli Case Overview
 
-> Compiled: 2026-10-13  
+> Compiled: 2026-12-14  
 > Chinese original: [`有利网事件说明.md`](../docs/有利网事件说明.md)  
-> Source range: the `yooli-action` evidence repository and archived Yooli website, analytical documents already assembled in `yooli-doc`, the 2017/2018 audit and compliance reports, and contemporaneous public media reporting.  
+> Source range: the `yooli-action` evidence repository and archived Yooli website, analytical documents already assembled in `yooli-doc`, the 2017/2018 audit and compliance reports, contemporaneous public media reporting, overseas issuer filings, third-party court-document indexes, and Cayman government notices.  
 > Purpose: connect the currently dispersed evidence into a coherent case narrative, explaining how Yooli evolved from a leading P2P platform backed by prominent venture capital into a deeply integrated asset-side business, then through industry-wide balance reduction, claim-transfer failure, and long-term wind-down, while identifying the issues that still require regulatory records, judicial investigation, or cash-flow evidence.
 >
 > **Important evidentiary note: this article strictly distinguishes among confirmed facts, platform statements/public promotion, media or lender allegations, and analytical questions arising from the existing evidence. Issues such as a fund pool, self-financing, retained repayments, or false guarantees are not described as established criminal facts without judicial findings, complete bank flows, or a look-through forensic audit.**
@@ -29,11 +29,15 @@ Compressed into one long development chain, the Yooli case can be described as f
 >
 > **When Yooli formally exited P2P matching in 2021, it said fewer than 110,000 lenders remained with about RMB 8 billion of outstanding loan balance. The wind-down then shifted toward whole-account transfers, shopping-mall routes, pass-through of underlying recoveries, and ultimately locality-based debt-claim recognition.**
 
-The central research task is not merely to say “the entire P2P industry failed.” Three questions are more important:
+**Update (14 December 2026):** Yooli's official help page describes all three financing rounds as VIE-structured. Third-party court-document indexes dated 2020-09-07 and 2021-01-20 identify four investment vehicles whose names correspond closely to the historical investors, and Cayman entity Yooli Holding Limited as respondent. A government gazette records its strike-off effective 2023-08-31. The relief sought, case numbers, outcomes, ownership chain and cash flows remain unverified. See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
+
+The central research task is not merely to say “the entire P2P industry failed.” Four questions are more important:
 
 1. **When did material risk actually form inside Yooli, and when and how did the platform fully disclose that risk to lenders?**
 2. **What were the real control and transaction relationships among the platform, asset-side institutions, borrower-service companies, and guarantors, and did any relationships require look-through disclosure as related-party transactions, self-financing, or circular funding?**
 3. **During risk resolution, why did Yooli report roughly 150,000 existing lenders as having achieved “full recovery of principal and interest,” while the final group of roughly 110,000 remained in a highly delinquent, high-bad-debt asset pool? How much of earlier exit cash came from normal borrower repayment, compensation, claim transfers, or other sources?**
+
+4. **What were the actual overseas equity and contractual-control arrangements, and do the indexed court proceedings have any demonstrable connection to domestic risk disclosure, wind-down or asset disposal?**
 
 ---
 
@@ -65,6 +69,10 @@ In 2015 Yooli completed another financing round of approximately US$46 million l
 - Caixin: https://finance.caixin.com/2015-07-26/100832930.html
 
 The three rounds together reached roughly the hundred-million-US-dollar scale. **Investment by prominent venture-capital firms did not constitute a guarantee of lender principal.** But to an ordinary lender, repeated investment by SoftBank China, Morningside, and Hillhouse was a powerful branding and credit signal and later became part of Yooli's own “capital backing” narrative.
+
+### 2.4 VIE financing and offshore board-role evidence
+
+The [platform's help page](https://m.yooli.com/views/appCommon/help/safety.jsp) describes the three rounds (2013-11-15, 2014-06-18, March 2015) as VIE-structured, with amounts in the tens-of-millions-of-US-dollars range, USD 50 million, and tens of millions of US dollars respectively. These are platform statements, not cash-receipt evidence. A 2015 Shanghai PRECISE Packaging prospectus identifies Alan Anlan Song as a director of “Yooli Hoding Limited” (original spelling); a [Meili Auto SEC draft registration statement](https://www.sec.gov/Archives/edgar/data/1778630/000095012319009278/filename1.htm) dated 2019-10-03 identifies Ren Yong as a director of Yooli.com Inc. since 2012. Hong Kong Yooli Limited was incorporated on 2014-04-04 (CR 2080927), but its relationship to Yooli is unverified. These names cannot be conflated into a confirmed ownership chain. See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
 
 ---
 
@@ -414,6 +422,12 @@ See:
 
 - [Post-2020 Risk Exposure: Disclosure-Page Lag and Material-Event Questions](./2020-disclosure-lag-and-material-event-questions.md)
 
+### Offshore court-document indexes and the material-event disclosure question
+
+The [2020-09-07 index](https://www.offshorealert.com/tag/morningside-china-tmt-fund-iii-lp/) and [2021-01-20 index](https://www.offshorealert.com/sbcvc-iv-as-company-ltd-et-al-v-yooli-holding-ltd-originating-summons-2021/) name SBCVC IV AS Company Limited, Morningside China TMT Fund III Co-Investment LP, Morningside China TMT Fund III LP, and Hillhouse Fin Holdings Limited as applicants and Cayman entity Yooli Holding Limited as respondent. Both documents are indexed as Originating Summons. The case numbers, relief sought and outcomes are unknown. The respondent is not the identified PRC operating company.
+
+These dates fall after Yooli's reported cessation of new loan disbursements and before its April 2021 exit update. In light of archived material-event pages, the timing warrants investigation of management knowledge, materiality and applicable disclosure duties; it does not establish concealment, preferential repayment or asset transfers. See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
+
 ---
 
 ## 10. 2020: from waiting in a transfer queue to deeply discounted exits
@@ -566,6 +580,10 @@ See:
 
 ---
 
+### Subsequent Cayman strike-off
+
+The [Cayman government Gazette, Issue 20/2023](https://www.gov.ky/content/published/api/v1.1/assets/CONTEC558254E5394DC0948AB658D6548E3C/native?cb=_cache_6a18&channelToken=c915417e96ad49e2bcda2e4d22158c40&download=true), published 2023-09-25, lists Yooli Holding Limited as struck off effective 2023-08-31 (printed pp. 1340, 1342). Strike-off is not evidence of completed liquidation, debt settlement, investor repayment, or termination of the court proceedings. Later registry status remains unverified.
+
 ## 15. Overall assessment supported by the current record
 
 The evidence across the two repositories supports several relatively stable conclusions.
@@ -614,7 +632,7 @@ See:
 
 ---
 
-## 16. Six highest-priority unresolved questions
+## 16. Seven highest-priority unresolved questions
 
 1. **What were the true monthly underlying delinquency rate, compensation amount, and compensation balance during 2018–2020?** Why could lender-facing overdue remain at zero for so long?
 2. **Who funded the increase in cumulative compensation from about RMB 603 million to about RMB 4.891 billion?** Which amounts were paid by guarantors, asset-side partners, platform-related parties, or other sources?
@@ -623,7 +641,9 @@ See:
 5. **Who were the buyers in discounted 2020 exits, where did their funds come from, and how were prices determined?** Were related parties involved, were different lenders prioritized differently, or were better/worse assets selectively reallocated?
 6. **How should the roughly RMB 13 billion decline from nearly RMB 21 billion principal receivable to about RMB 8 billion outstanding balance be bridged?** It should be decomposed into normal borrower repayment, guarantee compensation, ordinary claim transfers, discounted transfers, shopping-mall / in-kind arrangements, write-offs, and other asset disposal. It must not simply be labeled “RMB 13 billion cash paid by the platform.”
 
-Any significant progress on these six questions requires bank flows, platform general ledgers, claim-transfer records, underlying-loan repayment histories, guarantor compensation flows, and related-party transaction materials.
+7. **What is the relationship, if any, between the VIE financing, the 2020–2021 indexed court documents, the domestic wind-down and the 2023 strike-off?** Obtain the court documents, case numbers, subsequent orders, investment agreements, shareholder and director registers, and actual cash-flow records if any payments occurred.
+
+Any significant progress on these questions requires bank flows, platform general ledgers, claim-transfer records, underlying-loan repayment histories, guarantor compensation flows, and related-party transaction materials.
 
 ---
 
@@ -668,6 +688,8 @@ The English mirror now includes, among others:
 This overview serves as the main event narrative and index entry for those materials.
 
 ---
+
+Additional source and investigative log: [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
 
 ## 18. Evidentiary boundaries to preserve when using this overview
 

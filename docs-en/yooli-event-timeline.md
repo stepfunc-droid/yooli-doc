@@ -1,6 +1,6 @@
 # Yooli Event Timeline
 
-> Compiled: 2026-10-13  
+> Compiled: 2026-12-14  
 > Chinese original: [`有利网事件时间线.md`](../docs/有利网事件时间线.md)  
 > This timeline reconstructs Yooli's transition from normal operation and industry-wide balance reduction to claim-transfer congestion, cessation of new origination, formal P2P exit, and later claim disposal.  
 > To avoid turning inference into fact, each stage distinguishes among **official/original materials**, **media reports citing platform or regulatory data**, **lender complaints/media retellings**, and **analytical inference**.
@@ -40,6 +40,10 @@ This is important because early lender risk perception was not formed solely aro
 **Evidence type: archived Yooli pages / media interview.**
 
 - Sina Tech: http://tech.sina.com.cn/i/2014-01-14/10369095260.shtml
+
+### 2014–2015 | VIE financing and offshore governance leads
+
+The [platform help page](https://m.yooli.com/views/appCommon/help/safety.jsp) describes its 2013-11-15, 2014-06-18 and March 2015 financing rounds as VIE-structured. Hong Kong Yooli Limited (CR 2080927) was incorporated on 2014-04-04; its relationship to Yooli remains unverified. A 2015 Shanghai PRECISE Packaging prospectus names Alan Anlan Song as a director of “Yooli Hoding Limited” (original spelling; identity not verified). **Evidence: platform statements, official incorporation list and issuer disclosure.** See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
 
 ### 2015–2016 | Public shift toward the asset side and a “credit factory” acquisition/integration strategy
 
@@ -221,6 +225,10 @@ Archive:
 
 https://wayback.yooli-action.online/media/detail/191.html
 
+### 2019-10-03 | SEC draft filing discloses Ren Yong's Yooli.com Inc. directorship
+
+The [Meili Auto draft registration statement](https://www.sec.gov/Archives/edgar/data/1778630/000095012319009278/filename1.htm) identifies Ren Yong as a director of Yooli.com Inc. since 2012. The legal relationship to Yooli Holding Limited is unverified. **Evidence: retrospective issuer disclosure, not an independent SEC finding.**
+
 ### 2019-10-31 | Balance about RMB 12.6 billion; cumulative compensation about RMB 603 million; overdue still displayed as zero
 
 Yooli's archived operating page disclosed:
@@ -399,6 +407,10 @@ Later media also cited public information from Haidian Subdistrict indicating th
 
 **Stage assessment: by the second half of 2020, Yooli had effectively entered wind-down mode.**
 
+### 2020-09-07 | First indexed court document concerning Yooli Holding Limited
+
+A [third-party index](https://www.offshorealert.com/tag/morningside-china-tmt-fund-iii-lp/) identifies SBCVC IV AS Company Limited, Morningside China TMT Fund III Co-Investment LP, Morningside China TMT Fund III LP, and Hillhouse Fin Holdings Limited as applicants and Cayman entity Yooli Holding Limited as respondent in an Originating Summons. The case number, relief and outcome are unknown; the full document has not been obtained. **Evidence: third-party court-document index.**
+
 ### 2020-11-23 | Nearly five months after new origination stopped, Dingcunbao still accepted new lender funds
 
 A *21st Century Business Herald* reporter found that Yooli still displayed **3-, 6-, 12-, and 24-month** Dingcunbao products accepting funds, with expected annual returns around **6%–10%**.
@@ -414,6 +426,10 @@ Another core financial subsidiary in the Hemei system, Hemei Microcredit, entere
 ---
 
 ## 5. 2021: formal exit from P2P matching
+
+### 2021-01-20 | Second indexed court document involving the same parties
+
+A [second index](https://www.offshorealert.com/sbcvc-iv-as-company-ltd-et-al-v-yooli-holding-ltd-originating-summons-2021/) describes an eight-page Originating Summons involving the same parties. Whether these documents concern one case or separate proceedings remains unknown; neither repayment nor investor exit is established. **Evidence: third-party court-document index.**
 
 ### 2021-02-26 | Chengxixiang's 2019 annual regulatory review still shown as “passed”
 
@@ -549,6 +565,10 @@ By batch 102, large numbers of **2017 loans** appeared, showing that the wind-do
 ### 2023-02-13 | Batch 214 mainly reaches late-2016 loans
 
 By batch 214, the list mainly contained loans formed in **late 2016**.
+
+### 2023-08-31 / 2023-09-25 | Cayman strike-off and publication
+
+The [Cayman government Gazette, Issue 20/2023](https://www.gov.ky/content/published/api/v1.1/assets/CONTEC558254E5394DC0948AB658D6548E3C/native?cb=_cache_6a18&channelToken=c915417e96ad49e2bcda2e4d22158c40&download=true), published 2023-09-25 (printed pp. 1340, 1342), lists Yooli Holding Limited as struck off effective 2023-08-31. This does not establish liquidation, settlement, repayment or a link to the earlier proceedings. **Evidence: government gazette.**
 
 ### 2024-10-29 | Batch 295 still includes mid-2016 loans
 
@@ -692,6 +712,11 @@ See:
   https://www.01caijing.com/article/40767.htm
 
 ---
+
+### Offshore capital and court records
+
+- [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md): primary-source links, evidence distinctions and investigation log.
+- On 2026-12-14 a manual public-register search for Yooli returned no records, and an email requesting case numbers and court copies was sent to the Cayman registry; a reply is pending. This is an investigation date, not a historical court-event date.
 
 ## 12. Evidence-use notes
 

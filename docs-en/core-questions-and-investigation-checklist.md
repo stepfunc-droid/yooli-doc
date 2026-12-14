@@ -1,6 +1,6 @@
 # Current Core Questions and Investigation Checklist
 
-> Updated: 2026-10-14  
+> Updated: 2026-12-14  
 > Chinese original: [`当前核心问题与调查清单.md`](../docs/当前核心问题与调查清单.md)  
 > This is not a list of conclusions and does not presuppose a characterization of Yooli. It is a working list of the questions the project most needs to answer: what is already known, what remains missing, and which evidence would materially narrow the investigation.  
 > This English version is a research translation. If wording differs, the Chinese original controls.
@@ -192,6 +192,20 @@ Related analysis:
 
 - [Post-2020 Risk Exposure: Disclosure-Page Lag and Material-Event Questions](./2020-disclosure-lag-and-material-event-questions.md)
 
+## 13. What occurred within the overseas VIE capital structure, indexed court proceedings and subsequent strike-off?
+
+The platform describes three VIE financing rounds. A 2019 SEC issuer filing discloses Ren Yong's directorship of Yooli.com Inc. since 2012; a 2015 prospectus identifies Alan Anlan Song as director of “Yooli Hoding Limited” (original spelling). Third-party indexes dated 2020-09-07 and 2021-01-20 identify four historically investor-associated entities and Cayman respondent Yooli Holding Limited. Its strike-off effective 2023-08-31 is documented in a government gazette. The offshore ownership chain, actual claims, case numbers and outcomes remain unknown.
+
+| Priority | Question | Evidence needed |
+| --- | --- | --- |
+| P0 | Same case or separate proceedings? Relief, service, orders, or settlement? | Both Originating Summons documents, case numbers and subsequent orders |
+| P0 | Any actual investor redemption, repurchase or distribution, and source of funds? | Investment agreements, payment records, ledgers and bank flows |
+| P0 | When did management learn of the dispute, and did any applicable domestic material-event disclosure duty arise? | Service and board records, VIE agreements, applicable rules, announcements and regulatory reports |
+| P1 | Actual relationship among Yooli.com Inc., Yooli Holding Limited, Hong Kong Yooli Limited and domestic entities? | Registry records, shareholder/director registers, WFOE and VIE agreements |
+| P1 | Strike-off reason, assets/liabilities and possible restoration? | Registry records, court orders and liquidation records, if any |
+
+As of 2026-12-14, the project has emailed the Cayman FSD Registry; a manual public-register search for Yooli returned no records. Parallel options include contacting OffshoreAlert about individual documents, Carey Olsen about access to public records, and the Hong Kong and Cayman registries. No court originals, case numbers or repayment evidence have been obtained. See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
+
 ## What is most missing now?
 
 If the next stage of evidence gathering can be compressed into one sentence, it is this:
@@ -199,6 +213,8 @@ If the next stage of evidence gathering can be compressed into one sentence, it 
 > **Connect the numbers visible outside the platform with what actually happened to each underlying loan.**
 
 The most valuable materials are underlying-loan repayment cash flows, first delinquency dates, extension and restructuring agreements, guarantee and compensation details, collection records, internal risk-classification changes, and original IDs or full ledgers capable of identifying unique claims.
+
+An independent offshore evidence chain is also needed: originating court documents, later orders, corporate registers, investment and VIE agreements, and any cross-border transaction records. These do not substitute for loan-level data.
 
 Once even part of that chain is available, many issues that are currently only significant questions can be converted into specific time facts: what the platform knew, what it disclosed, and what ordinary lenders could not see.
 
