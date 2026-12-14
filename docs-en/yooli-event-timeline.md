@@ -227,7 +227,7 @@ https://wayback.yooli-action.online/media/detail/191.html
 
 ### 2019-10-03 | SEC draft filing discloses Ren Yong's Yooli.com Inc. directorship
 
-The [Meili Auto draft registration statement](https://www.sec.gov/Archives/edgar/data/1778630/000095012319009278/filename1.htm) identifies Ren Yong as a director of Yooli.com Inc. since 2012. The legal relationship to Yooli Holding Limited is unverified. **Evidence: retrospective issuer disclosure, not an independent SEC finding.**
+The [Meili Auto draft registration statement](https://www.sec.gov/Archives/edgar/data/1778630/000095012319009278/filename1.htm) identifies Ren Yong as a director of Yooli.com Inc. since 2012. Yooli.com Inc. is an English name publicly used by Yooli; its independent legal identity and relationship to Yooli Holding Limited are unverified. **Evidence: retrospective issuer disclosure, not an independent SEC finding.**
 
 ### 2019-10-31 | Balance about RMB 12.6 billion; cumulative compensation about RMB 603 million; overdue still displayed as zero
 
