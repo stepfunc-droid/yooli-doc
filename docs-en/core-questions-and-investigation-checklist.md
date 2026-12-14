@@ -201,7 +201,7 @@ The platform describes three VIE financing rounds. A 2019 SEC issuer filing disc
 | P0 | Same case or separate proceedings? Relief, service, orders, or settlement? | Both Originating Summons documents, case numbers and subsequent orders |
 | P0 | Any actual investor redemption, repurchase or distribution, and source of funds? | Investment agreements, payment records, ledgers and bank flows |
 | P0 | When did management learn of the dispute, and did any applicable domestic material-event disclosure duty arise? | Service and board records, VIE agreements, applicable rules, announcements and regulatory reports |
-| P1 | Which legal entity, if any, does the name Yooli.com Inc. identify? What are the relationships among the Cayman, Hong Kong and domestic entities? | Name and registry records, shareholder/director registers, WFOE and VIE agreements |
+| P1 | Which legal entity, if any, does the name Yooli.com Inc. identify? What is the relationship between Cayman Yooli Holding Limited and the domestic entities? | Name and registry records, shareholder/director registers, WFOE and VIE agreements |
 | P1 | Strike-off reason, assets/liabilities and possible restoration? | Registry records, court orders and liquidation records, if any |
 
 As of 2026-12-14, the project has emailed the Cayman FSD Registry; a manual public-register search for Yooli returned no records. Parallel options include contacting OffshoreAlert about individual documents, Carey Olsen about access to public records, and the Hong Kong and Cayman registries. No court originals, case numbers or repayment evidence have been obtained. See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).

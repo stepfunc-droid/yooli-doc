@@ -43,7 +43,7 @@ This is important because early lender risk perception was not formed solely aro
 
 ### 2014–2015 | VIE financing and offshore governance leads
 
-The [platform help page](https://m.yooli.com/views/appCommon/help/safety.jsp) describes its 2013-11-15, 2014-06-18 and March 2015 financing rounds as VIE-structured. Hong Kong Yooli Limited (CR 2080927) was incorporated on 2014-04-04; its relationship to Yooli remains unverified. A 2015 Shanghai PRECISE Packaging prospectus names Alan Anlan Song as a director of “Yooli Hoding Limited” (original spelling; identity not verified). **Evidence: platform statements, official incorporation list and issuer disclosure.** See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
+The [platform help page](https://m.yooli.com/views/appCommon/help/safety.jsp) describes its 2013-11-15, 2014-06-18 and March 2015 financing rounds as VIE-structured. A 2015 Shanghai PRECISE Packaging prospectus names Alan Anlan Song as a director of “Yooli Hoding Limited” (original spelling; identity not verified). **Evidence: platform statements and issuer disclosure.** See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
 
 ### 2015–2016 | Public shift toward the asset side and a “credit factory” acquisition/integration strategy
 
