@@ -15,7 +15,7 @@
 
 Compressed into one long development chain, the Yooli case can be described as follows:
 
-> **From 2013 to 2015, Yooli expanded rapidly with investment from prominent institutions including SoftBank China, Morningside, and Hillhouse, while using strong safety messaging such as “100% principal-and-interest protection.”**
+> **From 2013 to 2015, Yooli expanded rapidly with investment from prominent institutions including SoftBank China, Morningside, and Hillhouse, while using strong safety messaging such as “100% principal-and-interest protection.” The platform's help page describes all three rounds as VIE-structured.**
 >
 > **After 2015, Yooli explicitly moved deeper into the asset side. The platform increasingly became integrated with borrower servicing, asset sourcing, guarantees, and post-loan management, with overlap among personnel and institutions in some parts of the system.**
 >
@@ -27,16 +27,17 @@ Compressed into one long development chain, the Yooli case can be described as f
 >
 > **From late 2019 through mid-2020, claim-transfer liquidity deteriorated sharply, cumulative compensation and overdue rose rapidly, and by July 2020 public overdue had reached about RMB 2.678 billion while cumulative compensation was about RMB 4.891 billion. Large numbers of lenders could no longer exit normally, and deeply discounted transfer transactions began appearing.**
 >
+> **On 2020-09-07 and 2021-01-20, third-party court-document indexes record Originating Summons documents involving four investment vehicles whose names closely correspond to the historical investors, with Cayman entity Yooli Holding Limited as respondent. The case numbers, relief sought and outcomes remain unverified.**
+>
 > **When Yooli formally exited P2P matching in 2021, it said fewer than 110,000 lenders remained with about RMB 8 billion of outstanding loan balance. The wind-down then shifted toward whole-account transfers, shopping-mall routes, pass-through of underlying recoveries, and ultimately locality-based debt-claim recognition.**
-
-**Update (14 December 2026):** Yooli's official help page describes all three financing rounds as VIE-structured. Third-party court-document indexes dated 2020-09-07 and 2021-01-20 identify four investment vehicles whose names correspond closely to the historical investors, and Cayman entity Yooli Holding Limited as respondent. A government gazette records its strike-off effective 2023-08-31. The relief sought, case numbers, outcomes, ownership chain and cash flows remain unverified. See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
+>
+> **On 2023-08-31, Yooli Holding Limited was struck off, as recorded in the Cayman government gazette published on 2023-09-25. Its offshore and domestic ownership relationships, disposal of assets and liabilities, and any connection to the indexed proceedings remain unverified. Strike-off alone does not establish completed liquidation or investor repayment.** See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
 
 The central research task is not merely to say “the entire P2P industry failed.” Four questions are more important:
 
 1. **When did material risk actually form inside Yooli, and when and how did the platform fully disclose that risk to lenders?**
 2. **What were the real control and transaction relationships among the platform, asset-side institutions, borrower-service companies, and guarantors, and did any relationships require look-through disclosure as related-party transactions, self-financing, or circular funding?**
 3. **During risk resolution, why did Yooli report roughly 150,000 existing lenders as having achieved “full recovery of principal and interest,” while the final group of roughly 110,000 remained in a highly delinquent, high-bad-debt asset pool? How much of earlier exit cash came from normal borrower repayment, compensation, claim transfers, or other sources?**
-
 4. **What were the actual overseas equity and contractual-control arrangements, and do the indexed court proceedings have any demonstrable connection to domestic risk disclosure, wind-down or asset disposal?**
 
 ---
