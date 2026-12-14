@@ -280,7 +280,7 @@ This does not establish what management internally knew about the eventual crisi
 
 ---
 
-## 4. Late 2019 through mid-2020: claim-transfer liquidity crisis becomes visible
+## 4. Late 2019 through 2020: claim-transfer liquidity crisis and indexed offshore court records
 
 ### Around December 2019 | Many lenders later report materially slower maturity exits
 
@@ -550,7 +550,7 @@ This evidence confirms a significant governance dispute between the two core fou
 
 ---
 
-## 7. 2021–2024: serious-default notices continue, progressively reaching older loan vintages
+## 7. 2021–2024: continuing serious-default notices and offshore strike-off
 
 After the first serious-default borrower notice in June 2020, Yooli continued publishing such notices through **batch 295 on 2024-10-29**.
 
