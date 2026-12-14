@@ -583,7 +583,7 @@ See:
 
 ### Subsequent Cayman strike-off
 
-The [Cayman government Gazette, Issue 20/2023](https://www.gov.ky/content/published/api/v1.1/assets/CONTEC558254E5394DC0948AB658D6548E3C/native?cb=_cache_6a18&channelToken=c915417e96ad49e2bcda2e4d22158c40&download=true), published 2023-09-25, lists Yooli Holding Limited as struck off effective 2023-08-31 (printed pp. 1340, 1342). Strike-off is not evidence of completed liquidation, debt settlement, investor repayment, or termination of the court proceedings. Later registry status remains unverified.
+The [Cayman government Gazette, Issue 20/2023](https://yooli-action.online/downloads/Ga202023.pdf), published 2023-09-25, lists Yooli Holding Limited as struck off effective 2023-08-31 (printed pp. 1340, 1342). Strike-off is not evidence of completed liquidation, debt settlement, investor repayment, or termination of the court proceedings. Later registry status remains unverified.
 
 ## 15. Overall assessment supported by the current record
 

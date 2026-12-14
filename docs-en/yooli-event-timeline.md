@@ -568,7 +568,7 @@ By batch 214, the list mainly contained loans formed in **late 2016**.
 
 ### 2023-08-31 / 2023-09-25 | Cayman strike-off and publication
 
-The [Cayman government Gazette, Issue 20/2023](https://www.gov.ky/content/published/api/v1.1/assets/CONTEC558254E5394DC0948AB658D6548E3C/native?cb=_cache_6a18&channelToken=c915417e96ad49e2bcda2e4d22158c40&download=true), published 2023-09-25 (printed pp. 1340, 1342), lists Yooli Holding Limited as struck off effective 2023-08-31. This does not establish liquidation, settlement, repayment or a link to the earlier proceedings. **Evidence: government gazette.**
+The [Cayman government Gazette, Issue 20/2023](https://yooli-action.online/downloads/Ga202023.pdf), published 2023-09-25 (printed pp. 1340, 1342), lists Yooli Holding Limited as struck off effective 2023-08-31. This does not establish liquidation, settlement, repayment or a link to the earlier proceedings. **Evidence: government gazette.**
 
 ### 2024-10-29 | Batch 295 still includes mid-2016 loans
 
