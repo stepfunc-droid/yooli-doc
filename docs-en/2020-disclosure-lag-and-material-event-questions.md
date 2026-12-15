@@ -194,7 +194,15 @@ That formulation preserves the evidentiary force without exceeding what the arch
 
 ---
 
-## 8. The next high-value evidence is on the regulator side, not more copies of the same webpages
+## 8. Cayman director resignations, preferred-share surrender and lender disclosure
+
+The Cayman Grand Court's [order of 2020-10-21](https://yooli-action.online/downloads/N0OXTS44JVA1F19F641D513DD3F74B1D3EB5E60F58E486BE8AA.pdf) in FSD 199/2020 (MRHJ) declares that Alan Anlan Song, Qin Liu and Jing Hong ceased to be directors of Yooli Holding Limited as at 2020-01-08. Its [order of 2021-02-18](https://yooli-action.online/downloads/79S5B13ZFNCE1F6DBGF7F72BF645007DC1F3D88793CA1F0A2682.pdf) in FSD 17/2021 (CRJ) declares that the four plaintiffs had surrendered the specified 45,144,501 Series A, B and C preferred shares to the company and orders the register of members updated. Both orders record that the defendant filed neither an acknowledgement of service nor a notice of intention to defend. Why judicial intervention was necessary, the surrender date and consideration, implementation of the orders and disclosure to mainland lenders remain unresolved. Neither proceeding sought repayment of investment principal or winding up.
+
+The director resignations predate cessation of new origination; both court orders predate the 2021-03-03 archived Material Events page, which still displayed all seven categories as “None”. No dedicated explanation by Yooli has been located in the project's collected materials. That is not proof of nondisclosure across all channels or a legal violation: the Cayman-to-mainland control links, materiality, management knowledge, applicable disclosure rules and other communication channels must be examined. See the Chinese [overseas capital report](../docs/有利网境外资本架构及开曼群岛司法记录.md) and [consolidated event/disclosure comparison](../docs/2020年风险暴露后的信息披露页面滞后与重大事项疑点.md).
+
+---
+
+## 9. The next high-value evidence is on the regulator side, not more copies of the same webpages
 
 The public website evidence is now close to its limit. To assess whether disclosure was compliant, the missing materials are:
 

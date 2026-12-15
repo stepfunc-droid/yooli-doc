@@ -280,7 +280,7 @@ This does not establish what management internally knew about the eventual crisi
 
 ---
 
-## 4. Late 2019 through 2020: claim-transfer liquidity crisis and indexed offshore court records
+## 4. Late 2019 through 2020: claim-transfer liquidity crisis and offshore director-resignation proceedings
 
 ### Around December 2019 | Many lenders later report materially slower maturity exits
 
@@ -291,6 +291,10 @@ This date comes primarily from lender complaints and media interviews; it is not
 Later Yooli customer-service explanations are consistent with the mechanism: Dingcunbao exit required **claim transfer**, not direct platform cash payment, and when assignment capacity declined users entered queues according to service-period end date.
 
 Accordingly, **around December 2019 is a useful practical boundary between “stock reduction with relatively functional exits” and “serious claim-transfer congestion,” while remaining an approximate rather than legally fixed date.**
+
+### 2020-01-08 | Three directors ceased office
+
+The [later court order](https://yooli-action.online/downloads/N0OXTS44JVA1F19F641D513DD3F74B1D3EB5E60F58E486BE8AA.pdf) declares Alan Anlan Song, Qin Liu and Jing Hong ceased to be directors of Yooli Holding Limited on this date. The reasons and management's knowledge remain unresolved. **Evidence: court order.**
 
 ### 2020-01-14 | Chengxixiang receives renewed financing-guarantee license
 
@@ -407,9 +411,13 @@ Later media also cited public information from Haidian Subdistrict indicating th
 
 **Stage assessment: by the second half of 2020, Yooli had effectively entered wind-down mode.**
 
-### 2020-09-07 | First indexed court document concerning Yooli Holding Limited
+### 2020-09-01 / 09-07 | Application to correct directors' register
 
-A [third-party index](https://www.offshorealert.com/tag/morningside-china-tmt-fund-iii-lp/) identifies SBCVC IV AS Company Limited, Morningside China TMT Fund III Co-Investment LP, Morningside China TMT Fund III LP, and Hillhouse Fin Holdings Limited as applicants and Cayman entity Yooli Holding Limited as respondent in an Originating Summons. The case number, relief and outcome are unknown; the full document has not been obtained. **Evidence: third-party court-document index.**
+The [originating summons](https://yooli-action.online/downloads/285QRSG285SU1EIIBA755DD717AF47FFB17F7FB04FC875D2D323.pdf) in FSD 199/2020 is dated September 1; September 7 is the fee stamp date. The four plaintiffs seek correction of the directors' register and notification to the Registrar. **Evidence: originating summons.**
+
+### 2020-10-21 | Cayman court confirms director resignations
+
+The [order](https://yooli-action.online/downloads/N0OXTS44JVA1F19F641D513DD3F74B1D3EB5E60F58E486BE8AA.pdf) confirms cessation as at 2020-01-08 and directs registry updates, including an alternative route after 14 days following service of the order if the company has not notified the Registrar. The defendant filed neither an acknowledgement of service nor a notice of intention to defend. **Evidence: court order.**
 
 ### 2020-11-23 | Nearly five months after new origination stopped, Dingcunbao still accepted new lender funds
 
@@ -427,9 +435,13 @@ Another core financial subsidiary in the Hemei system, Hemei Microcredit, entere
 
 ## 5. 2021: formal exit from P2P matching
 
-### 2021-01-20 | Second indexed court document involving the same parties
+### 2021-01-20 | Application to confirm preferred-share surrender
 
-A [second index](https://www.offshorealert.com/sbcvc-iv-as-company-ltd-et-al-v-yooli-holding-ltd-originating-summons-2021/) describes an eight-page Originating Summons involving the same parties. Whether these documents concern one case or separate proceedings remains unknown; neither repayment nor investor exit is established. **Evidence: third-party court-document index.**
+The [originating summons](https://yooli-action.online/downloads/3S6381QIANV31F4DC8739C1FC1EBCD7AC90C5882944E876A9121.pdf) in separate case FSD 17/2021 requests confirmation of surrender and rectification of the register of members under section 46.
+
+### 2021-02-18 | Cayman court confirms surrender of 45,144,501 preferred shares
+
+The [order](https://yooli-action.online/downloads/79S5B13ZFNCE1F6DBGF7F72BF645007DC1F3D88793CA1F0A2682.pdf) confirms surrender of specified Series A, B and C preferred shares and permits the registered-office provider to update the register. The defendant filed neither an acknowledgement of service nor a notice of intention to defend. Consideration, reasons for judicial intervention and actual implementation remain unresolved. **Evidence: court order.**
 
 ### 2021-02-26 | Chengxixiang's 2019 annual regulatory review still shown as “passed”
 
@@ -716,7 +728,7 @@ See:
 ### Offshore capital and court records
 
 - [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md): primary-source links, evidence distinctions and investigation log.
-- On 2026-12-14 a manual public-register search for Yooli returned no records, and an email requesting case numbers and court copies was sent to the Cayman registry; a reply is pending. This is an investigation date, not a historical court-event date.
+- Both originating summonses and both court orders have now been obtained; the specialist report preserves the investigation log.
 
 ## 12. Evidence-use notes
 

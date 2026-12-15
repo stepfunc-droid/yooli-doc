@@ -12,7 +12,7 @@ Company and policy names are translated descriptively on first use where helpful
 - [Yooli Event Timeline](./yooli-event-timeline.md) — chronological reconstruction from rapid expansion through risk transmission and wind-down
 - [Yooli’s Last Public Operating Data](./last-public-operating-data.md) — lender counts, outstanding balances, overdue amounts, compensation, and metric definitions
 - [Current Core Questions and Investigation Checklist](./core-questions-and-investigation-checklist.md) — the most important unresolved factual questions and evidence gaps
-- [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md) — VIE financing, 2020–2021 indexed Cayman court documents, 2023 strike-off and unresolved offshore structure (full specialist report currently in Chinese).
+- [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md) — VIE financing, 2020–2021 Cayman summonses and orders on director resignations and preferred-share surrender, 2023 strike-off and unresolved offshore structure (full specialist report currently in Chinese).
 
 ## Asset side, guarantees, and related companies
 

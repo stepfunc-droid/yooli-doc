@@ -2,7 +2,7 @@
 
 > Compiled: 2026-12-14  
 > Chinese original: [`有利网事件说明.md`](../docs/有利网事件说明.md)  
-> Source range: the `yooli-action` evidence repository and archived Yooli website, analytical documents already assembled in `yooli-doc`, the 2017/2018 audit and compliance reports, contemporaneous public media reporting, overseas issuer filings, third-party court-document indexes, and Cayman government notices.  
+> Source range: the `yooli-action` evidence repository and archived Yooli website, analytical documents already assembled in `yooli-doc`, the 2017/2018 audit and compliance reports, contemporaneous public media reporting, overseas issuer filings, Cayman originating summonses, court orders, and government notices.  
 > Purpose: connect the currently dispersed evidence into a coherent case narrative, explaining how Yooli evolved from a leading P2P platform backed by prominent venture capital into a deeply integrated asset-side business, then through industry-wide balance reduction, claim-transfer failure, and long-term wind-down, while identifying the issues that still require regulatory records, judicial investigation, or cash-flow evidence.
 >
 > **Important evidentiary note: this article strictly distinguishes among confirmed facts, platform statements/public promotion, media or lender allegations, and analytical questions arising from the existing evidence. Issues such as a fund pool, self-financing, retained repayments, or false guarantees are not described as established criminal facts without judicial findings, complete bank flows, or a look-through forensic audit.**
@@ -27,11 +27,11 @@ Compressed into one long development chain, the Yooli case can be described as f
 >
 > **From late 2019 through mid-2020, claim-transfer liquidity deteriorated sharply, cumulative compensation and overdue rose rapidly, and by July 2020 public overdue had reached about RMB 2.678 billion while cumulative compensation was about RMB 4.891 billion. Large numbers of lenders could no longer exit normally, and deeply discounted transfer transactions began appearing.**
 >
-> **On 2020-09-07 and 2021-01-20, third-party court-document indexes record Originating Summons documents involving four investment vehicles whose names closely correspond to the historical investors, with Cayman entity Yooli Holding Limited as respondent. The case numbers, relief sought and outcomes remain unverified.**
+> **Three directors of Yooli Holding Limited ceased office as at 2020-01-08, as declared by the Cayman court on 2020-10-21. In a separate case, the order of 2021-02-18 confirmed surrender of 45,144,501 specified preferred shares by four historical investor vehicles. The reasons judicial intervention was needed, consideration and disclosure to lenders remain unresolved.**
 >
 > **When Yooli formally exited P2P matching in 2021, it said fewer than 110,000 lenders remained with about RMB 8 billion of outstanding loan balance. The wind-down then shifted toward whole-account transfers, shopping-mall routes, pass-through of underlying recoveries, and ultimately locality-based debt-claim recognition.**
 >
-> **On 2023-08-31, Yooli Holding Limited was struck off, as recorded in the Cayman government gazette published on 2023-09-25. Its offshore and domestic ownership relationships, disposal of assets and liabilities, and any connection to the indexed proceedings remain unverified. Strike-off alone does not establish completed liquidation or investor repayment.** See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
+> **On 2023-08-31, Yooli Holding Limited was struck off, as recorded in the Cayman government gazette published on 2023-09-25. Its offshore and domestic ownership relationships, disposal of assets and liabilities, and any connection to the two court proceedings remain unverified. Strike-off alone does not establish completed liquidation or investor repayment.** See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
 
 The central research task is not merely to say “the entire P2P industry failed.” Four questions are more important:
 
@@ -425,9 +425,9 @@ See:
 
 ### Offshore court-document indexes and the material-event disclosure question
 
-The [2020-09-07 index](https://www.offshorealert.com/tag/morningside-china-tmt-fund-iii-lp/) and [2021-01-20 index](https://www.offshorealert.com/sbcvc-iv-as-company-ltd-et-al-v-yooli-holding-ltd-originating-summons-2021/) name SBCVC IV AS Company Limited, Morningside China TMT Fund III Co-Investment LP, Morningside China TMT Fund III LP, and Hillhouse Fin Holdings Limited as applicants and Cayman entity Yooli Holding Limited as respondent. Both documents are indexed as Originating Summons. The case numbers, relief sought and outcomes are unknown. The respondent is not the identified PRC operating company.
+The Cayman Grand Court's [order of 2020-10-21](https://yooli-action.online/downloads/N0OXTS44JVA1F19F641D513DD3F74B1D3EB5E60F58E486BE8AA.pdf) in FSD 199/2020 (MRHJ) declares that Alan Anlan Song, Qin Liu and Jing Hong ceased to be directors of Yooli Holding Limited as at 2020-01-08. Its [order of 2021-02-18](https://yooli-action.online/downloads/79S5B13ZFNCE1F6DBGF7F72BF645007DC1F3D88793CA1F0A2682.pdf) in FSD 17/2021 (CRJ) declares that the four plaintiffs had surrendered the specified 45,144,501 Series A, B and C preferred shares to the company and orders the register of members updated. Both orders record that the defendant filed neither an acknowledgement of service nor a notice of intention to defend. Why judicial intervention was necessary, the surrender date and consideration, implementation of the orders and disclosure to mainland lenders remain unresolved. Neither proceeding sought repayment of investment principal or winding up.
 
-These dates fall after Yooli's reported cessation of new loan disbursements and before its April 2021 exit update. In light of archived material-event pages, the timing warrants investigation of management knowledge, materiality and applicable disclosure duties; it does not establish concealment, preferential repayment or asset transfers. See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
+The director resignations preceded the reported cessation of new origination, while both orders preceded the April 2021 exit update. In light of archived material-event pages, the timing warrants investigation of management knowledge, materiality and applicable disclosure duties; it does not establish concealment, preferential repayment or asset transfers. See [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md).
 
 ---
 
