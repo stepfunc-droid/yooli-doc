@@ -14,6 +14,8 @@ Company and policy names are translated descriptively on first use where helpful
 - [Current Core Questions and Investigation Checklist](./core-questions-and-investigation-checklist.md) — the most important unresolved factual questions and evidence gaps
 - [Overseas Capital Structure and Cayman Islands Court Records (Chinese original)](../docs/有利网境外资本架构及开曼群岛司法记录.md) — VIE financing, 2020–2021 Cayman summonses and orders on director resignations and preferred-share surrender, 2023 strike-off and unresolved offshore structure (full specialist report currently in Chinese).
 
+## Investors and offshore directors
+
 - [Alan Anlan Song (宋安澜): Biographical and Governance Record (Chinese original)](../docs/宋安澜.md) — SBCVC, early financing contacts and the Cayman court-confirmed director resignation.
 
 ## Asset side, guarantees, and related companies
