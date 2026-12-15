@@ -423,7 +423,7 @@ See:
 
 - [Post-2020 Risk Exposure: Disclosure-Page Lag and Material-Event Questions](./2020-disclosure-lag-and-material-event-questions.md)
 
-### Offshore court-document indexes and the material-event disclosure question
+### Offshore director resignations, preferred-share surrender and the material-event disclosure question
 
 The Cayman Grand Court's [order of 2020-10-21](https://yooli-action.online/downloads/N0OXTS44JVA1F19F641D513DD3F74B1D3EB5E60F58E486BE8AA.pdf) in FSD 199/2020 (MRHJ) declares that Alan Anlan Song, Qin Liu and Jing Hong ceased to be directors of Yooli Holding Limited as at 2020-01-08. Its [order of 2021-02-18](https://yooli-action.online/downloads/79S5B13ZFNCE1F6DBGF7F72BF645007DC1F3D88793CA1F0A2682.pdf) in FSD 17/2021 (CRJ) declares that the four plaintiffs had surrendered the specified 45,144,501 Series A, B and C preferred shares to the company and orders the register of members updated. Both orders record that the defendant filed neither an acknowledgement of service nor a notice of intention to defend. Why judicial intervention was necessary, the surrender date and consideration, implementation of the orders and disclosure to mainland lenders remain unresolved. Neither proceeding sought repayment of investment principal or winding up.
 
